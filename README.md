@@ -1,2 +1,2 @@
 # Cloud_Projects
-View Documentation to some of the projects in did with AWS console.
+View Documentation to some of the projects i did with AWS console.
